@@ -1,0 +1,17 @@
+1. 문제 개요
+OTT 플랫폼에서 시청하는 콘텐츠 정보를 관리하는 프로그램을 작성하시오.
+
+프로그램은 contents.txt 파일에서 콘텐츠 정보를 읽어오고, 사용자가 메뉴를 통해 콘텐츠를 추가, 조회, 검색, 수정, 삭제, 시청 횟수 증가 및 통계 출력 기능을 수행할 수 있어야 한다.
+
+2. 메뉴 구성
+===== OTT Content Manager =====
+1. List
+2. Add
+3. Search
+4. Edit
+5. Remove
+6. Update Views
+7. Report
+0. Save and Exit
+Select menu:
+
